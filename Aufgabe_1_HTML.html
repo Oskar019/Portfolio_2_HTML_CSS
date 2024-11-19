@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensa Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section>
+        <h1>Speise<span>plan</span></h1>
+        <form>
+            <label for="datum">Datum:</label>
+            <select id="datum" name="datum">
+                <option value="2024-11-18">Montag, 17. November 2023</option>
+                <option value="2024-11-19">Dienstag, 18. November 2023</option>
+                <option value="2024-11-20">Mittwoch, 19. November 2023</option>
+            </select>
+
+            <label for="gerichte">Gerichte:</label>
+            <select id="gerichte" name="gerichte" multiple>
+                <option value="essen1">Penne in Sahnesoße mit Speck</option>
+                <option value="essen2">Spinat-Pilz Lasagne</option>
+                <option value="essen3">Nudelsuppe mit Hähnchen und Gemüse</option>
+                <option value="essen4">gefüllte Reisbällchen mit Rahmsoße</option>
+            </select>
+
+            <input type="button" value="Hinzufügen">
+        </form>
+    </section>
+    <section>
+        <h2>Tage<span>buch</span></h2>
+        <ul>
+            <li>
+                <h4>Montag, 15. November 2023</h4>
+                <a href="https://www.sw-ka.de/en/hochschulgastronomie/speiseplan/mensa_erzberger/" target="_blank">
+                    Nudelsuppe mit Hähnchen und Gemüse
+                </a><br>
+                <h3>873 kcal, 42g Protein, 127g Kohlenhydrate, 33g Fett</h3>
+            </li>
+            <li>
+                <h4>Dienstag, 16. November 2023</h4>
+                <a href="https://www.sw-ka.de/en/hochschulgastronomie/speiseplan/mensa_erzberger/" target="_blank">
+                    Spinat-Pilz Lasagne
+                </a><br>
+                <h3>1034 kcal, 38g Protein, 386g Kohlenhydrate, 56g Fett</h3>
+            </li>
+            <li>
+                <h4>Mittwoch, 17. November 2023</h4>
+                <a href="https://www.sw-ka.de/en/hochschulgastronomie/speiseplan/mensa_erzberger/" target="_blank">
+                    gefüllte Reisbällchen mit Rahmsoße
+                </a><br>
+                <h3>765 kcal, 26g Protein, 184g Kohlenhydrate, 32g Fett</h3>
+            </li>
+        </ul>
+    </section>
+    <section>
+        <h2>Zusammenfassung der <span>Nährstoffe</span></h2>
+        <table>
+            <tr>
+                <td class="energie">2672 kcal<br>Energie</td>
+                <td class="protein">106 g<br>Protein</td>
+                <td class="kohlenhydrate">697 g<br>Kohlenhydrate</td>
+                <td class="fett">121 g<br>Fett</td>
+                <td class="kosten">16,00 €<br>Gesamtkosten</td>
+            </tr>
+        </table>
+    </section>
+</body>
+</html>

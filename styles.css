@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding:0;
+    margin:0;
+    background-color: #6ddc7d;
+    color: #333;
+}
+
+h1, h2 {
+    color: #27945f;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+h3{
+    font-size: 1em;
+    padding:15px;
+}
+h4{
+    font-size: 1.6em;
+    padding:5px;
+}
+
+section {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+}
+
+span{
+    color: #d6d317;
+}
+
+select {
+    padding: 8px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input {
+    background-color: #25adc9;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+input:hover{
+    background-color: #cc0099;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f2f2f2;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+li a {
+    color: #1c1fdf;
+    text-decoration: none;
+    font-size: 1.3em;
+    padding:10px;
+}
+
+li a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    border-radius: 16px;
+}
+
+.energie {
+    background-color: #168a9f;
+}
+
+.protein {
+    background-color: #221dc2;
+}
+
+.kohlenhydrate {
+    background-color: #cb1cc9;
+}
+
+.fett {
+    background-color: #e12020;
+}
+.kosten{
+    background-color: #3eb42e;
+}
+
